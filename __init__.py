@@ -1,3 +1,1 @@
-"""Agentic AI-Based Autonomous Data Intelligence & Decision Support System."""
-
-__version__ = "1.0.0"
+"""Enterprise dark navy & blue Streamlit SaaS UI package."""
